@@ -1,0 +1,17 @@
+{
+  "name": "orrigo",
+  "displayName": "Orrigo",
+  "version": "1.1.4",
+  "description": "Orrigo workflows for investment-management firms: answer RFPs and DDQs, find approved Vault answers, look up portfolio and firm figures, and prepare client materials. Every procedure is served at run time by the Orrigo MCP server to a signed-in Orrigo user.",
+  "author": {
+    "name": "Orrigo",
+    "url": "https://www.orrigo.ai"
+  },
+  "license": "Proprietary; see LICENSE",
+  "homepage": "https://www.orrigo.ai",
+  "repository": "https://github.com/S2Strategy/orrigo-agent-plugins",
+  "icon": "./logo.png",
+  "documentationUrl": "https://www.orrigo.ai",
+  "supportUrl": "https://www.orrigo.ai/contact",
+  "privacyPolicyUrl": "https://www.orrigo.ai/privacy"
+}

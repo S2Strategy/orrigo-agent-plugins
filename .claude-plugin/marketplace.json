@@ -1,0 +1,14 @@
+{
+  "name": "orrigo",
+  "description": "Orrigo skills for investment-management firms: RFP and DDQ responses, Vault answers, portfolio and firm data, served by the Orrigo MCP server to signed-in users.",
+  "owner": {
+    "name": "Orrigo"
+  },
+  "plugins": [
+    {
+      "name": "orrigo",
+      "source": "./",
+      "description": "Orrigo workflows for RFPs, DDQs, Vault answers, firm figures and client materials, backed by the Orrigo MCP server."
+    }
+  ]
+}

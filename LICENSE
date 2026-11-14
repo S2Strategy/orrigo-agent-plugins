@@ -1,0 +1,37 @@
+Orrigo Agent Plugins License
+
+Copyright (c) 2026 S2 Strategy, Inc. All rights reserved.
+
+1. Grant. S2 Strategy, Inc. ("Orrigo") grants you a limited, non-exclusive, non-transferable,
+   revocable license to
+   (a) view the files in this repository, and
+   (b) install and use the plugin and skills in this repository, in Anthropic Claude, OpenAI
+       ChatGPT, Microsoft 365 Copilot or another supported assistant, solely with a valid Orrigo
+       account and for your own firm's internal business purposes.
+
+2. Restrictions. Except as stated in section 1, no right is granted. You may not copy, modify,
+   adapt, translate, merge, redistribute, sublicense, sell, rent, lend, host or create derivative
+   works from these files, in whole or in part, nor remove or alter any notice in them. You may not
+   use these files to build a product or service that competes with Orrigo.
+
+3. The service. The plugin connects to the Orrigo MCP server. Use of that server, and of any data
+   it returns, is governed by your firm's agreement with S2 Strategy, Inc. and the S2 Strategy,
+   Inc. Terms of Service at https://www.orrigo.ai/terms-of-service. Nothing in this license grants
+   access to the server.
+
+4. Ownership. S2 Strategy, Inc. and its licensors own all right, title and interest in these
+   files. This is a license, not a sale.
+
+5. Termination. This license ends automatically if you breach it or when your Orrigo account ends.
+   On termination you must stop using the plugin and delete your copies of these files.
+
+6. Trademarks. Orrigo and the Orrigo logo are trademarks of S2 Strategy, Inc. This license grants
+   no right to use them, except to identify the plugin as Orrigo's within the assistant it is
+   installed in.
+
+7. No warranty or liability. THESE FILES ARE PROVIDED "AS IS", WITHOUT WARRANTY OR LIABILITY OF
+   ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+   PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL ORRIGO BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY ARISING FROM OR IN CONNECTION WITH THESE FILES OR THEIR USE.
+
+S2 Strategy, Inc., https://www.orrigo.ai. Questions: https://www.orrigo.ai/contact
