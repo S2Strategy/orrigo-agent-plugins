@@ -12,6 +12,8 @@ server (`https://mcp.orrigo.ai/mcp`) to a signed-in Orrigo user.
   the Orrigo MCP server, under your own OAuth sign-in to Orrigo. No data is sent until you sign in.
 - **Fetches:** approved Vault answers, RFP and DDQ data, firm figures and portfolio data, and the
   procedure text for the workflow you asked for, from your firm's Orrigo account.
+- **Saves:** only when you ask it to import a document's question-and-answer pairs and confirm the
+  upload. They are saved in Orrigo as drafts, for a person to review before they join the Vault.
 
 Installing the plugin never signs anyone in. An organization Owner enables the Orrigo connector once;
 each user then signs in to Orrigo from Claude before the first call. Without an Orrigo account the

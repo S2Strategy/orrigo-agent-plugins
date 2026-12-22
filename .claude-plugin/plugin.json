@@ -1,7 +1,7 @@
 {
   "name": "orrigo",
   "displayName": "Orrigo",
-  "version": "1.1.5",
+  "version": "1.2.0",
   "description": "Orrigo workflows for investment-management firms: answer RFPs and DDQs, find approved Vault answers, look up portfolio and firm figures, and prepare client materials. Every procedure is served at run time by the Orrigo MCP server to a signed-in Orrigo user.",
   "author": {
     "name": "Orrigo",
